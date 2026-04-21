@@ -1,0 +1,9 @@
+.env
+*.enc
+*.tmp
+api_keeper_heartbeat.txt
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
